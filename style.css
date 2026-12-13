@@ -332,6 +332,20 @@ main { padding: 0 var(--gutter); }
   margin: 0 0 12px;
   font-size: 15px;
 }
+.work-text h5 {
+  margin: 20px 0 4px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--blue);
+}
+.work-text h4 + h5,
+.work-text h4 + p + h5 { margin-top: 8px; }
+.work-text strong {
+  font-weight: 700;
+  color: var(--ink);
+  background: linear-gradient(transparent 62%, rgba(29, 79, 145, 0.14) 62%);
+}
 
 /* Research（公開時用） */
 .slide { margin-bottom: 32px; }
