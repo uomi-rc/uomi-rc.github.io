@@ -280,22 +280,21 @@ main { padding: 0 var(--gutter); }
 }
 .work-media {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  grid-template-columns: 1fr;
+  gap: 24px;
   align-content: start;
   padding: 28px;
   border-right: 1px solid var(--rule);
 }
 .work-media figure { margin: 0; }
-.work-media figure:first-child,
-.work-media figure.video { grid-column: 1 / -1; }
+/* 写真はトリミングせず全体を見せる（縦長は高さを抑えて左右に余白） */
 .work-media img {
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  max-height: 560px;
+  object-fit: contain;
+  background: var(--paper);
   border: 1px solid var(--rule);
 }
-.work-media figure:first-child img { aspect-ratio: 16 / 10; }
 .work-media figcaption {
   margin-top: 6px;
   font-size: 13px;
